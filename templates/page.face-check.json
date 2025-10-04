@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "main": {
+      "type": "faceseek-widget",
+      "settings": {
+        "heading": "Check the portrait before you buy",
+        "widget": "face"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
